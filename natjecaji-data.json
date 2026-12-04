@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:44:20Z",
+ "generated": "2026-12-04T07:48:38Z",
  "izvori": [
   "https://spec.edo.hr/",
   "https://zdravlje.gov.hr/o-ministarstvu/djelokrug-1297/kutak-za-djelatnike-u-zdravstvu/specijalisticko-usavrsavanje-za-doktore-medicine-1350/natjecaji-za-specijalizaciju-7155/7155"
@@ -20,7 +20,7 @@
    "rokProcijenjen": true,
    "rokNapomena": "",
    "parsed": false,
-   "pokusaja": 2,
+   "pokusaja": 3,
    "zupanija": "Osječko-baranjska",
    "prviPut": "2026-12-03"
   },
@@ -39,7 +39,7 @@
    "rokProcijenjen": true,
    "rokNapomena": "",
    "parsed": false,
-   "pokusaja": 2,
+   "pokusaja": 3,
    "zupanija": "Krapinsko-zagorska",
    "prviPut": "2026-12-03"
   },
@@ -58,7 +58,7 @@
    "rokProcijenjen": true,
    "rokNapomena": "",
    "parsed": false,
-   "pokusaja": 2,
+   "pokusaja": 3,
    "zupanija": "Šibensko-kninska",
    "prviPut": "2026-12-03"
   },
@@ -1236,7 +1236,7 @@
    "rokProcijenjen": true,
    "rokNapomena": "",
    "parsed": false,
-   "pokusaja": 2,
+   "pokusaja": 3,
    "zupanija": "",
    "prviPut": "2026-12-03"
   },
