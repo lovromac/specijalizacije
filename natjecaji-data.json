@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-10T12:52:56Z",
+ "generated": "2026-12-10T17:11:31Z",
  "izvori": [
   "https://spec.edo.hr/",
   "https://zdravlje.gov.hr/o-ministarstvu/djelokrug-1297/kutak-za-djelatnike-u-zdravstvu/specijalisticko-usavrsavanje-za-doktore-medicine-1350/natjecaji-za-specijalizaciju-7155/7155"
  ],
  "natjecaji": [
+  {
+   "id": "8427866",
+   "naslov": "odluka: Opća bolnica Karlovac 0",
+   "ustanova": "odluka: Opća bolnica Karlovac 0",
+   "vrsta": "natjecaj",
+   "nn": "NN 142/2026",
+   "objavljen": "2026-12-09",
+   "link": "https://narodne-novine.nn.hr/clanci/oglasi/full/o8427866.html",
+   "pdf": "https://spec.edo.hr/eli/oglasni/2026/142/8427866/pdf",
+   "izvor": "spec.edo.hr",
+   "specs": [],
+   "rok": "",
+   "rokProcijenjen": true,
+   "rokNapomena": "",
+   "parsed": false,
+   "pokusaja": 1,
+   "zupanija": "Karlovačka",
+   "prviPut": "2026-12-10"
+  },
   {
    "id": "8427510",
    "naslov": "Ljekarne srce, Osijek 0",
@@ -1279,25 +1298,6 @@
    "prviPut": "2026-11-18"
   },
   {
-   "id": "8422159",
-   "naslov": "Dom zdravlja Varaždinske županije 0",
-   "ustanova": "Dom zdravlja Varaždinske županije 0",
-   "vrsta": "natjecaj",
-   "nn": "NN 101/2026",
-   "objavljen": "2026-09-11",
-   "link": "https://narodne-novine.nn.hr/clanci/oglasi/full/o8422159.html",
-   "pdf": "https://spec.edo.hr/eli/oglasni/2026/101/8422159/pdf",
-   "izvor": "spec.edo.hr",
-   "specs": [],
-   "rok": "",
-   "rokProcijenjen": true,
-   "rokNapomena": "",
-   "parsed": false,
-   "pokusaja": 3,
-   "zupanija": "Varaždinska",
-   "prviPut": "2026-11-18"
-  },
-  {
    "id": "8422120",
    "naslov": "Poliklinika za rehabilitaciju osoba sa smetnjama u razvoju, Split 0",
    "ustanova": "Poliklinika za rehabilitaciju osoba sa smetnjama u razvoju, Split 0",
@@ -1621,6 +1621,25 @@
    "prviPut": "2026-11-18"
   },
   {
+   "id": "m56610aca",
+   "naslov": "DOM ZDRAVLJA VIROVITIČKO-PODRAVSKE ŽUPANIJE",
+   "ustanova": "Dom zdravlja virovitičko-podravske županije",
+   "vrsta": "natjecaj",
+   "nn": "",
+   "objavljen": "2026-09-03",
+   "link": "https://zdravlje.gov.hr/UserDocsImages/2026_Specijalizacije/2026.09.03._NATJECAJ_DZVPZ.pdf",
+   "pdf": "https://zdravlje.gov.hr/UserDocsImages/2026_Specijalizacije/2026.09.03._NATJECAJ_DZVPZ.pdf",
+   "izvor": "zdravlje.gov.hr",
+   "specs": [],
+   "rok": "",
+   "rokProcijenjen": true,
+   "rokNapomena": "",
+   "parsed": false,
+   "pokusaja": 1,
+   "zupanija": "Virovitičko-podravska",
+   "prviPut": "2026-12-10"
+  },
+  {
    "id": "m52bbf50b",
    "naslov": "NASTAVNI ZAVOD ZA JAVNO ZDRAVSTVO PRIMORSKO-GORANSKE ŽUPANIJE",
    "ustanova": "Nastavni zavod za javno zdravstvo primorsko-goranske županije",
@@ -1638,6 +1657,25 @@
    "pokusaja": 3,
    "zupanija": "Primorsko-goranska",
    "prviPut": "2026-11-23"
+  },
+  {
+   "id": "m4c7274a6",
+   "naslov": "ZAVOD ZA JAVNO ZDRAVSTVO VARAŽDINSKE ŽUPANIJE",
+   "ustanova": "Zavod za javno zdravstvo varaždinske županije",
+   "vrsta": "natjecaj",
+   "nn": "",
+   "objavljen": "2026-09-02",
+   "link": "https://zdravlje.gov.hr/UserDocsImages/2026_Specijalizacije/2026.09.02._NATJECAJ_ZJZVZ.pdf",
+   "pdf": "https://zdravlje.gov.hr/UserDocsImages/2026_Specijalizacije/2026.09.02._NATJECAJ_ZJZVZ.pdf",
+   "izvor": "zdravlje.gov.hr",
+   "specs": [],
+   "rok": "",
+   "rokProcijenjen": true,
+   "rokNapomena": "",
+   "parsed": false,
+   "pokusaja": 1,
+   "zupanija": "Varaždinska",
+   "prviPut": "2026-12-10"
   },
   {
    "id": "m0edccaa6",
