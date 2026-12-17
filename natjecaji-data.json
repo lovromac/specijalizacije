@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-17T13:24:10Z",
+ "generated": "2026-12-17T19:58:27Z",
  "izvori": [
   "https://spec.edo.hr/",
   "https://zdravlje.gov.hr/o-ministarstvu/djelokrug-1297/kutak-za-djelatnike-u-zdravstvu/specijalisticko-usavrsavanje-za-doktore-medicine-1350/natjecaji-za-specijalizaciju-7155/7155"
  ],
  "natjecaji": [
+  {
+   "id": "8428201",
+   "naslov": "Zavod za javno zdravstvo Vukovarsko-srijemske županije 0",
+   "ustanova": "Zavod za javno zdravstvo Vukovarsko-srijemske županije 0",
+   "vrsta": "natjecaj",
+   "nn": "NN 146/2026",
+   "objavljen": "2026-12-16",
+   "link": "https://narodne-novine.nn.hr/clanci/oglasi/full/o8428201.html",
+   "pdf": "https://spec.edo.hr/eli/oglasni/2026/146/8428201/pdf",
+   "izvor": "spec.edo.hr",
+   "specs": [],
+   "rok": "",
+   "rokProcijenjen": true,
+   "rokNapomena": "",
+   "parsed": false,
+   "pokusaja": 1,
+   "zupanija": "Vukovarsko-srijemska",
+   "prviPut": "2026-12-17"
+  },
   {
    "id": "8427866",
    "naslov": "odluka: Opća bolnica Karlovac 0",
@@ -1295,25 +1314,6 @@
    "parsed": false,
    "pokusaja": 3,
    "zupanija": "Karlovačka",
-   "prviPut": "2026-11-18"
-  },
-  {
-   "id": "8422120",
-   "naslov": "Poliklinika za rehabilitaciju osoba sa smetnjama u razvoju, Split 0",
-   "ustanova": "Poliklinika za rehabilitaciju osoba sa smetnjama u razvoju, Split 0",
-   "vrsta": "natjecaj",
-   "nn": "NN 101/2026",
-   "objavljen": "2026-09-11",
-   "link": "https://narodne-novine.nn.hr/clanci/oglasi/full/o8422120.html",
-   "pdf": "https://spec.edo.hr/eli/oglasni/2026/101/8422120/pdf",
-   "izvor": "spec.edo.hr",
-   "specs": [],
-   "rok": "",
-   "rokProcijenjen": true,
-   "rokNapomena": "",
-   "parsed": false,
-   "pokusaja": 3,
-   "zupanija": "Splitsko-dalmatinska",
    "prviPut": "2026-11-18"
   },
   {
